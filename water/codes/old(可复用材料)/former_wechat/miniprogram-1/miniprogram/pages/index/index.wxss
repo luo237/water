@@ -1,0 +1,121 @@
+.smkp {
+  position: absolute;
+  left: 120px;
+  top: -90rpx;
+  width: 210rpx;
+  height: 547rpx;
+  transform: rotate(-90deg);
+  border-radius: 20rpx;
+  background: #FFFFFF;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.3);
+}
+
+.xmkp {
+  position: absolute;
+  left: 120px;
+  top: 180rpx;
+  width: 210rpx;
+  height: 547rpx;
+  transform: rotate(-90deg);
+  border-radius: 20rpx;
+  background: #FFFFFF;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.3);
+}
+
+.zuobian1 {
+  position: absolute;
+  left: 0rpx;
+  top: 2rpx;
+  width: 210rpx;
+  height: 260rpx;
+  border-radius: 20rpx;
+  background: #D8D8D8;
+}
+
+.zuobian2 {
+  position: absolute;
+  left: 0rpx;
+  top: 2rpx;
+  width: 210rpx;
+  height: 260rpx;
+  border-radius: 20rpx;
+  background: #D8D8D8;
+}
+
+.jia {
+  position: absolute;
+  left: 350rpx;
+  top: 620rpx;
+  width: 80rpx;
+  height: 80rpx;
+  color: #A4A4A4;
+}
+
+.jiahao {
+  position: absolute;
+  left: 0rpx;
+  top: 0rpx;
+  width: 80rpx;
+  height: 80rpx;
+}
+
+.tb1 {
+  position: absolute;
+  left: 100rpx;
+  top: 80rpx;
+  width: 90rpx;
+  height: 90rpx;
+  transform: rotate(90deg);
+}
+
+.wenzi1 {
+  position: absolute;
+  left: -45rpx;
+  top: 105rpx;
+  width: 183rpx;
+  height: 70rpx;
+  font-family: STKaiti;
+  font-size: 36rpx;
+  font-weight: normal;
+  letter-spacing: 0em;
+  transform: rotate(90deg);
+  color: #9E9E9E;
+}
+
+.rate {
+  position: absolute;
+  right: 0rpx;
+  top: 350rpx;
+  width: 183rpx;
+  height: 100rpx;
+  font-family: STKaiti;
+  font-size: 36rpx;
+  font-weight: normal;
+  letter-spacing: 0em;
+  transform: rotate(90deg);
+  color: #9E9E9E;
+  z-index: 999
+}
+
+.tb2 {
+  position: absolute;
+  left: 100rpx;
+  top: 80rpx;
+  width: 90rpx;
+  height: 90rpx;
+  transform: rotate(90deg);
+}
+
+.wenzi2 {
+  position: absolute;
+  left: -45rpx;
+  top: 105rpx;
+  width: 183rpx;
+  height: 70rpx;
+  font-family: STKaiti;
+  font-size: 36rpx;
+  font-weight: normal;
+  letter-spacing: 0em;
+  transform: rotate(90deg);
+  color: #9E9E9E;
+}

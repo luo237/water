@@ -1,0 +1,329 @@
+<!--pages/home/home.wxml-->
+<van-tabs swipeable animated active="{{ active }}">
+  <van-tab title="我的设备">
+    <view class="index-data-wrapper"> 
+       <!-- <view class="index-data">
+        <image class="index-data-logo" src="../static/image/touch.png"></image>
+         <view class="index-data-text">
+          <view class="index-data-title"> <text>触摸按键</text> </view>
+          <view class="index-data-value"> <text>{{Touch}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Touch_power}}%</text> </view>
+        </view> 
+      </view>  -->
+       <!-- <view class="index-data">
+        <image class="index-data-logo" src="../static/image/raindrop.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>雨滴检测</text> </view>
+          <view class="index-data-value"> <text>{{Raindrop}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Raindrop_power}}%</text> </view>
+        </view>
+      </view>  -->
+     </view>
+    <view class="index-data-wrapper">
+      <!-- <view class="index-data">
+        <image class="index-data-logo" src="../static/image/temp.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>温度</text> </view>
+          <view class="index-data-value"> <text>{{Temperature}}℃</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Temperature_power}}%</text> </view>
+        </view>
+      </view> -->
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/humi.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>水表</text> </view>
+          <view class="index-data-value"> <text><!--{{Humidity}}%-->#000000</text> </view>
+          <view class="index-data-title" style="color: red;font-weight:bold ;"> <text>未连接</text> </view>
+          <view class="index-data-value"> <text>{{Temperature_power}}</text> </view>
+        </view>
+      </view>
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/humi.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>水表</text> </view>
+          <view class="index-data-value"> <text><!--{{Humidity}}%-->#07fff</text> </view>
+          <view class="index-data-title"> <text>累计流量</text> </view>
+          <view class="index-data-value"> <text>31</text> </view>
+        </view>
+      </view>
+    </view>
+    <view class="index-data-wrapper">
+      <view class="index-data">
+        <image class="index-data-logo" style="width: 100px;" src="../static/image/add.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>添加设备</text> </view>
+          <!-- <view class="index-data-value"> <text>{{Flame}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Flame_power}}%</text> </view> -->
+          <input class="index-data-text" placeholder="设备id:"/>
+        </view>
+        
+      </view>
+      
+      <!-- <view class="index-data">
+        <image class="index-data-logo" src="../static/image/door.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>门的检测</text> </view>
+          <view class="index-data-value"> <text>{{Photoelectric}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Photoelectric_power}}%</text> </view>
+        </view>
+      </view> -->
+    </view>
+    <!-- <view class="index-data-wrapper">
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/combustible.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>可燃气体</text> </view>
+          <view class="index-data-value"> <text>{{Combustible}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Combustible_power}}%</text> </view>
+        </view>
+      </view>
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/body.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>人体检测</text> </view>
+          <view class="index-data-value"> <text>{{Infrared}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Infrared_power}}%</text> </view>
+        </view>
+      </view>
+    </view> -->
+    <!-- <view class="index-data-wrapper">
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/smoke.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>烟雾检测</text> </view>
+          <view class="index-data-value"> <text>{{Smoke}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Smoke_power}}%</text> </view>
+        </view>
+      </view>
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/voltage.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>电压监测</text> </view>
+          <view class="index-data-value"> <text>{{Potentiometer}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Potentiometer_power}}%</text> </view>
+        </view>
+      </view>
+    </view> -->
+<!-- 
+    <view class="index-data-wrapper">
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/light.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>光照度</text> </view>
+          <view class="index-data-value"> <text>{{Light}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Light_power}}%</text> </view>
+        </view>
+      </view>
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/distance.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>距离监测</text> </view>
+          <view class="index-data-value"> <text>{{Ultrasonic}}cm</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Ultrasonic_power}}%</text> </view>
+        </view>
+      </view>
+    </view> -->
+  </van-tab>
+  <van-tab title="控制面板">
+    <view class="index-data-wrapper">
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/beep.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title">
+            <text>自动控制</text>
+            <switch bindchange="onBeepChange" color="#3d7ef9"></switch>
+          </view>
+        </view>
+      </view>
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/status2.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>状态</text> </view>
+          <!-- <view class="index-data-value"> <text>{{Buzzer_status}}</text> </view> 与下一行替换-->
+          <view class="index-data-value"> <text>正常</text> </view>
+          <view class="index-data-value"> <text>全部关闭</text> </view>
+          <!-- <view class="index-data-value"> <text>{{Buzzer_power}}%</text> </view> -->
+          <switch bindchange="onBeepChange" color="#3d7ef9"></switch>
+        </view>
+      </view>
+      
+    </view>
+    
+    <!-- <view class="index-data-wrapper">
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/fan.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title">
+            <text>风扇</text>
+            <switch bindchange="onFanChange" color="#3d7ef9"></switch>
+          </view>
+        </view>
+      </view>
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/status2.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>状态</text> </view>
+          <view class="index-data-value"> <text>{{Fan_status}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Fan_power}}%</text> </view>
+        </view>
+      </view>
+    </view> -->
+    <!-- <view class="index-data-wrapper">
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/relay.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title">
+            <text>继电器</text>
+            <switch bindchange="onRelayChange" color="#3d7ef9"></switch>
+          </view>
+        </view>
+      </view>
+      <view class="index-data">
+        <image class="index-data-logo" src="../static/image/status2.png"></image>
+        <view class="index-data-text">
+          <view class="index-data-title"> <text>状态</text> </view>
+          <view class="index-data-value"> <text>{{Relay_status}}</text> </view>
+          <view class="index-data-title"> <text>剩余电量</text> </view>
+          <view class="index-data-value"> <text>{{Relay_power}}%</text> </view>
+        </view>
+      </view>
+    </view> -->
+    <!-- <view class="log">
+        <text style="log-title">event log</text>
+        <text style="log-text">{{event1}}123</text>
+        <text style="log-text">{{event1}}123</text>
+      </view> -->
+  </van-tab>
+  <van-tab title="统计数据">
+    <van-notice-bar scrollable
+      color="#1989fa"
+      background="#ecf9ff"
+      text="点击此处进行初始化，并自动重连所有设备"
+    />
+    <van-collapse value="{{ activeNames }}" bind:change="onCollapseChange">
+      <van-collapse-item title="水表 #07fff" name="1">
+        <!-- <view class="body-title">
+          <text class="text-title">上限(℃):</text>
+          <van-stepper value="{{ Temperature_upper_threshold }}" bind:change="onTemperatureUpperChange" min="-50"
+            max="100" input-width="80px" button-size="40px" />
+        </view> -->
+        <view class="text-title">本日水流量：1.21  L</view>
+        <view class="text-title">昨日水流量：0.00  m³</view>
+        <view class="text-title">本月水流量：0.00  m³</view>
+        <view class="text-title">上月水流量：0.00  m³</view>
+        <view class="text-title">本月应缴费：0.00  RMB</view>
+        <view class="body-title">2022年7月13日</view>
+        
+        <!-- <view class="body-title">
+          <text class="text-title">下限(℃):</text>
+          <van-stepper value="{{ Temperature_lower_threshold }}" bind:change="onTemperatureLowerChange" min="-50"
+            max="100" input-width="80px" button-size="40px" />
+        </view> -->
+      </van-collapse-item>
+
+      <!-- <van-collapse-item title="湿度 Humi" name="2">
+        <view class="body-title">
+          <text class="text-title">上限(%):</text>
+          <van-stepper value="{{ Humidity_upper_threshold }}" bind:change="onHumidityUpperChange" min="0" max="100"
+            input-width="80px" button-size="40px" />
+        </view>
+        <view class="body-title">
+          <text class="text-title">下限(%):</text>
+          <van-stepper value="{{ Humidity_lower_threshold }}" bind:change="onHumidityLowerChange" min="0" max="100"
+            input-width="80px" button-size="40px" />
+        </view>
+      </van-collapse-item>
+
+      <van-collapse-item title="火焰传感器" name="3">
+        <view class="body-title">
+          <text class="text-title">上限:</text>
+          <van-stepper value="{{ Flame_upper_threshold }}" bind:change="onFlameUpperChange" min="0" max="4096"
+            input-width="80px" button-size="40px" />
+        </view>
+        <view class="body-title">
+          <text class="text-title">下限:</text>
+          <van-stepper value="{{ Flame_lower_threshold }}" bind:change="onFlameLowerChange" min="0" max="4096"
+            input-width="80px" button-size="40px" />
+        </view>
+      </van-collapse-item>
+
+      <van-collapse-item title="烟雾传感器" name="4">
+        <view class="body-title">
+          <text class="text-title">上限:</text>
+          <van-stepper value="{{ Smoke_upper_threshold }}" bind:change="onSmokeUpperChange" min="0" max="4096"
+            input-width="80px" button-size="40px" />
+        </view>
+        <view class="body-title">
+          <text class="text-title">下限:</text>
+          <van-stepper value="{{ Smoke_lower_threshold }}" bind:change="onSmokeLowerChange" min="0" max="4096"
+            input-width="80px" button-size="40px" />
+        </view>
+      </van-collapse-item>
+
+      <van-collapse-item title="雨滴传感器" name="5">
+        <view class="body-title">
+          <text class="text-title">上限:</text>
+          <van-stepper value="{{ Raindrop_upper_threshold }}" bind:change="onRaindropUpperChange" min="0" max="4096"
+            input-width="80px" button-size="40px" />
+        </view>
+        <view class="body-title">
+          <text class="text-title">下限:</text>
+          <van-stepper value="{{ Raindrop_lower_threshold }}" bind:change="onRaindropLowerChange" min="0" max="4096"
+            input-width="80px" button-size="40px" />
+        </view>
+      </van-collapse-item>
+
+      <van-collapse-item title="可燃气体传感器" name="6">
+        <view class="body-title">
+          <text class="text-title">上限:</text>
+          <van-stepper value="{{ Combustible_upper_threshold }}" bind:change="onCombustibleUpperChange" min="0"
+            max="4096" input-width="80px" button-size="40px" />
+        </view>
+        <view class="body-title">
+          <text class="text-title">下限:</text>
+          <van-stepper value="{{ Combustible_lower_threshold }}" bind:change="onCombustibleLowerChange" min="0"
+            max="4096" input-width="80px" button-size="40px" />
+        </view>
+      </van-collapse-item>
+
+      <van-collapse-item title="光照传感器" name="7">
+        <view class="body-title">
+          <text class="text-title">上限:</text>
+          <van-stepper value="{{ Light_upper_threshold }}" bind:change="onLightUpperChange" min="0" max="4096"
+            input-width="80px" button-size="40px" />
+        </view>
+        <view class="body-title">
+          <text class="text-title">下限:</text>
+          <van-stepper value="{{ Light_lower_threshold }}" bind:change="onLightLowerChange" min="0" max="4096"
+            input-width="80px" button-size="40px" />
+        </view>
+      </van-collapse-item> -->
+
+      <!-- <van-collapse-item title="电位器传感器" name="8">
+        <view class="body-title">
+          <text class="text-title">上限:</text>
+          <van-stepper value="{{ Potentiometer_upper_threshold }}" bind:change="onPotentiometerUpperChange" min="0"
+            max="4096" input-width="80px" button-size="40px" />
+        </view>
+        <view class="body-title">
+          <text class="text-title">下限:</text>
+          <van-stepper value="{{ Potentiometer_lower_threshold }}" bind:change="onPotentiometerLowerChange" min="0"
+            max="4096" input-width="80px" button-size="40px" />
+        </view> 
+       </van-collapse-item> -->
+
+    </van-collapse>
+  </van-tab>
+</van-tabs>

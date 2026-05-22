@@ -1,0 +1,24 @@
+<!--wxml-->
+<view class="zode">
+  <view class="smkp">
+    <text class="rate">当前水流量：{{rate_l}} L\n {{rate_ml}} ml </text>
+    <view class="zuobian1">
+      <image src="/image/droplet.png" class="tb1"></image>
+      <text class="wenzi1">水表#07fff{{status}}</text>
+
+    </view>
+  </view>
+  <view class="xmkp">
+    <view class="zuobian2">
+      <image src="/image/droplet.png" class="tb2"></image>
+      <text class="wenzi2">水表#0000</text>
+      <!-- <view wx:for="{{array}}">
+    {{index}}: {{item.message}}
+    </view> -->
+    </view>
+
+  </view>
+  <view class="jia">
+    <image src="/image/plus-circle.png" class="jiahao" bindtap="request"></image>
+  </view>
+</view>

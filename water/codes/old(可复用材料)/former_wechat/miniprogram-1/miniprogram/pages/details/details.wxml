@@ -1,0 +1,30 @@
+<view class="zo">
+  <view class="ka1">
+    <text class="wenzi1">水表 #07fff</text>
+    <view class="xiamian">
+      <image class="img1" src="../../image/chart.png"></image>
+        <!--
+        <view  wx:for="{{array}}" class="text">
+         {{index}}: {{item.message}}  
+        {{item.time}}---{{item.message}}
+        </view>  -->
+
+        <!-- <view  wx:for="{{tmp}}" class="text">
+         {{index}}: {{item}}  
+        </view> -->
+        
+    </view>
+    
+    <!-- <image class="tb1" src="/image/方向一.png"></image> -->
+
+  </view>
+  <view class="ka2">
+    <view class="xiamian2">
+    </view>
+    <text class="wenzi2">水表 log</text>
+    <image class="tb2" src="/image/方向一.png"></image>
+  </view>
+  <view class="jia" bindtap="request">
+    <image src="/image/plus-circle.png" class="jiahao"></image>
+  </view>
+</view>

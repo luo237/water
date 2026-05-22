@@ -1,0 +1,28 @@
+<!--pages/disan/disan.wxml-->
+<view class="zo">
+<view class="zuo">
+    <switch class="switch" checked="{{switch1Checked}}" bindchange="switch1Change"/>
+<!-- <view class="zuoka">
+<image class="zuotb" src="/image/trello.png"></image>
+</view>
+<text class="zi2" wx:if="{{condition_open}}">开</text>
+<text class="zi1" wx:if="{{condition_close}}">关</text> -->
+</view>
+<text class="wenzi1">自动控制</text>
+
+<view class="you">
+  <switch class="switch" checked="{{switch1Checked}}" bindchange="switch1Change"/>
+<!-- <view class="youka">
+<image class="youtb" src="/image/circle.png" bindtap="doorinfo_change"></image>
+</view>
+<text class="zi2">开</text>  
+<text class="zi1">关</text>-->
+</view>
+
+<text class="wenzi2">水阀状态</text>
+</view>
+
+<view class="ka1">
+  <text class="text">2021/11/11日 用水报告\n</text>
+  <text class="text">本日用水 8.24 L ，相比上日（11/10） 增加8.16L，同比增长10200%</text>
+</view>

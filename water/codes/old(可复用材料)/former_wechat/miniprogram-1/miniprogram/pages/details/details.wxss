@@ -1,0 +1,142 @@
+/* pages/details/details.wxss */
+.ka1{
+  position: absolute;
+  /* left: 140rpx;
+  top: 15rpx; */
+  /* width: 476rpx;
+  height: 609rpx;  */
+  top:60rpx;
+  left:80rpx;
+  width: 609rpx;
+  height: 476rpx;
+
+  /* transform: rotate(-90deg); */
+  border-radius: 30rpx;
+  background: #A4A4A4;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.3);
+}
+.xiamian{
+  flex-direction: column;
+  text-align: center;
+  /* align-items: center; */
+  /* align-content: center; */
+
+  position: absolute;
+  left: 2rpx;
+  top: 80rpx;
+  /* width: 387rpx;
+  height: 605rpx; */
+  width: 600rpx;
+  height: 400rpx; 
+  border-radius: 10px 10px 10px 10px;
+  background: #FCFCFC;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.3);
+}
+.ka2{
+  position: absolute;
+  left: 74rpx;
+  top: 620rpx;
+  width: 609rpx;
+  height: 248rpx;
+  border-radius: 10px;
+  background: #A4A4A4;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.3);
+}
+.xiamian2{
+  position: absolute;
+  left: 0rpx;
+  top: 85rpx;
+  width: 605rpx;
+  height: 161rpx;
+  border-radius: 0px 0px 10px 10px;
+  background: #FCFCFC;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.3);
+}
+.jia{
+  position: absolute;
+  left: 335rpx;
+  top: 915rpx;
+  width: 80rpx;
+  height: 80rpx;
+  color: #A4A4A4;
+  }
+.jiahao{
+    position: absolute;
+    left: 0rpx;
+    top: 0rpx;
+    width: 80rpx;
+    height: 80rpx;
+}
+.wenzi1{
+  position: relative;
+left: 30rpx;
+top: 10rpx;
+width: 180rpx;
+height: 70rpx;
+font-family: STKaiti;
+font-size: 30rpx;
+font-weight: normal;
+letter-spacing: 0em;
+transform: rotate(90deg);
+color: #464343;
+}
+
+.text{
+  color: #464343;
+  font-size: 35rpx;
+  margin: 5rpx;
+  padding: 5rpx;
+}
+.tb1{
+  position: absolute;
+left: 400rpx;
+top: 500rpx;
+width: 70rpx;
+height: 70rpx;
+transform: rotate(90deg);
+}
+.wenzi2{
+  position: absolute;
+left: 30rpx;
+top: 30rpx;
+width: 180rpx;
+height: 70rpx;
+font-family: STKaiti;
+font-size: 30rpx;
+font-weight: normal;
+letter-spacing: 0em;
+
+color: #464343;
+}
+
+.img1{
+  width: 605rpx;
+  height: 400rpx;
+}
+
+.tb2{
+  position: absolute;
+  left: 500rpx;
+  top: 10rpx;
+  width: 70rpx;
+  height: 70rpx;
+  transform: rotate(180deg);
+
+}
+
+.ratelist{
+
+  position: relative;
+  /* left: 33rpx; */
+  top: 12rpx;
+  /* width: 100rpx; */
+  height: auto;
+  font-family: STKaiti;
+  font-size: 30rpx; 
+  font-weight: normal;
+  letter-spacing: 0em;
+  /* transform: rotate(90deg); */
+  color: #464343;
+  margin:auto;
+  
+}

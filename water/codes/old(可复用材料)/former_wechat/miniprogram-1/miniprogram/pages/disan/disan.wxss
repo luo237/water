@@ -1,0 +1,150 @@
+/* pages/disan/disan.wxss */
+.zuo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 100rpx;
+  top: 80rpx;
+  width: 260rpx;
+  height: 160rpx;
+  border-radius: 30rpx;
+  /* background: #C0BFBF; */
+  /* box-shadow: inset 0px 4px 10px 0px rgba(0, 0, 0, 0.5); */
+}
+
+.you {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 410rpx;
+  top: 80rpx;
+  width: 260rpx;
+  height: 160rpx;
+  border-radius: 30rpx;
+  /* background: #7BC9F4;
+  box-shadow: inset 0px 4px 10px 0px rgba(0, 0, 0, 0.5); */
+
+}
+
+.wenzi1 {
+  position: absolute;
+  left: 140rpx;
+  top: 260rpx;
+  width: 170rpx;
+  height: 62rpx;
+  font-family: STKaiti;
+  font-size: 40rpx;
+  font-weight: normal;
+  letter-spacing: 0em;
+  color: #000000;
+}
+
+.wenzi2 {
+  position: absolute;
+  left: 450rpx;
+  top: 260rpx;
+  width: 170rpx;
+  height: 62rpx;
+  font-family: STKaiti;
+  font-size: 40rpx;
+  font-weight: normal;
+  letter-spacing: 0em;
+  color: #000000;
+}
+
+.zuoka {
+  position: absolute;
+  left: 2rpx;
+  top: 1rpx;
+  width: 180rpx;
+  height: 156rpx;
+  border-radius: 30rpx;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  border: 1px solid #FFFAFA;
+}
+
+.youka {
+  position: absolute;
+  left: 78rpx;
+  top: 1rpx;
+  width: 180rpx;
+  height: 156rpx;
+  border-radius: 30rpx;
+  background: #FFFFFF;
+  box-sizing: border-box;
+  border: 1px solid #FFFAFA;
+}
+
+.zuotb {
+  position: absolute;
+  left: 42.5rpx;
+  top: 33rpx;
+  width: 90rpx;
+  height: 90rpx;
+}
+
+.text{
+  width: 100%;
+  font-family: STKaiti;
+  font-size: 40rpx;
+  font-weight: normal;
+  letter-spacing: 0em;
+  color: #000000;
+}
+
+.youtb {
+  position: absolute;
+  left: 45rpx;
+  top: 33rpx;
+  width: 90rpx;
+  height: 90rpx;
+}
+
+.zi1 {
+  position: absolute;
+  left: 180rpx;
+  top: 37rpx;
+  width: 85rpx;
+  height: 105rpx;
+  font-family: STKaiti;
+  font-size: 72rpx;
+  font-weight: normal;
+  letter-spacing: 0em;
+  color: #000000;
+}
+
+.zi2 {
+  position: absolute;
+  left: 5rpx;
+  top: 37rpx;
+  width: 85rpx;
+  height: 105rpx;
+  font-family: STKaiti;
+  font-size: 72rpx;
+  font-weight: normal;
+  letter-spacing: 0em;
+  color: #000000;
+}
+
+.switch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ka1{
+  text-align: center;
+  position: absolute;
+  top:360rpx;
+  left:120rpx;
+  width: 509rpx;
+  height: 276rpx;
+
+  /* transform: rotate(-90deg); */
+  border-radius: 30rpx;
+  background: #A4A4A4;
+  box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.3);
+}

@@ -1,0 +1,40 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/logs/logs",
+    "pages/details/details",
+    "pages/disan/disan"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#767676",
+    "navigationBarTitleText": "鸿蒙智能水表",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#767676",
+    "selectedColor": "#000000",
+    "backgroundColor": "#D8D8D8",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "image/组件11.png",
+        "selectedIconPath": "image/组件12.png",
+        "text": "我的设备"
+      },
+      {
+        "pagePath": "pages/disan/disan",
+        "iconPath": "image/组件21.png",
+        "selectedIconPath": "image/组件22.png",
+        "text": "控制面板"
+      },
+      {
+        "pagePath": "pages/details/details",
+        "iconPath": "image/组件31.png",
+        "selectedIconPath": "image/组件32.png",
+        "text": "统计数据"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}
